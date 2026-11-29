@@ -98,7 +98,28 @@
             animation-iteration-count: infinite;
             animation-timing-function: linear;
         }
+        .title_container {
+            width: 100vw;
+            height: 20vh;
+            display: flex;
+            
+            background-image: linear-gradient(90deg, #FF0000 0%, #FF8000 12.5%, #FFFF00 25%, #00FF2F 37.5%, #00FFF7 50%, #0037FF 62.5%, #3300FF 75%, #FF00FF 87.5%);
+            background-repeat: no-repeat;
+            background-size: cover;
 
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+        }
+        .title {
+            width: 99.5%;
+            height: 95%;
+            text-align: center;
+            font-size: 5rem;
+            background-color: #060628;
+            padding: 1rem;
+            box-sizing: border-box;
+        }
 /*=============== Homepage Styling ===============*/
         @keyframes homepage_title_animation {
             24.99% {
@@ -148,8 +169,8 @@
             animation-fill-mode: forwards;
         }
         #homepage_title_background {
-            width: 27rem;
-            height: 20rem;
+            width: 27vw;
+            height: 40vh;
             display: flex;
             flex-direction: row;
             align-items: center;
@@ -159,14 +180,18 @@
             border-radius: 0 38% 0 38%;
             border-width: 1rem;
             border-style: solid;
-            background-color: #060628;
-            border-color: #FF0000;
+            border-color: transparent;
+            background: 
+                linear-gradient(#060628, #060628) padding-box,
+                linear-gradient(90deg, #FF0000 0%, #FF8000 12.5%, #FFFF00 25%, #00FF2F 37.5%, #00FFF7 50%, #0037FF 62.5%, #3300FF 75%, #FF00FF 87.5%) border-box;
             box-shadow: 0 0 0 2rem #060628;
         }
         #homepage_title {
             text-align: center;
             font-size: 4rem;
-            color: black;
+            color: #00FF2F;
+            /* border-color: #00FF2F;
+            border-style: dashed; */
         }
         #homepage_container_1 {
             width: 100vw;
@@ -265,53 +290,25 @@
                 background-image: url(sbrv1.jpg);
             }
         }
-        #species_title_container {
-            width: 100vw;
-            display: flex;
-            flex-direction: row;
-            flex-wrap: nowrap;
-            background-image: url(sbrv1.jpg);
-            background-repeat: no-repeat;
-            background-size: cover;
-            z-index: 9;
-            border-width: 0px 0px 10px 0px;
-
-            /* cycles through background images */
-            animation-name: species_title_animation;
-            animation-duration: 10s;
-            animation-iteration-count: infinite;
-            animation-timing-function: linear;
-            animation-fill-mode: forwards;
-            justify-content: center;
-        }
+        /* #species_title_container {
+            color: #FF0000;
+        } */
         #species_title {
-            /* width: 27%; */
-            text-align: center;
-            font-size: 5rem;
-            background-color: #3300FF;
-            margin: 2rem;
-            padding: 1rem;
-            z-index: 9;
+            color: #FFFF00;
         }
         #species_container_1 {
             width: 100vw;
             height: 100vh;
-            display: flex;
-            flex-direction: row;
-            flex-wrap: wrap;
-
-            /* background image */
-            background-image: url(sbrv1.jpg);
-            background-repeat: no-repeat;
-            background-size: cover;
-            z-index: 9;
-
-            /* text */
-            justify-content: center;
-            align-items: end;
+            color: #00FF2F;
+            text-align: center;
+            font-size: 2rem;
+            background-color: #191947;
+            padding: 1rem;
+            margin: 0;
+            border-color: #00FF2F;
+            border-style: double;
+            border-width: 1rem;
             box-sizing: border-box;
-            padding-bottom: 10px;
-            font-size: 1.5rem;
         }
         #species_container_2 {
             width: 100vw;
@@ -329,8 +326,8 @@
             /* background: linear-gradient(to right, #2ac7eb, #29a2d3); */
             z-index: 9;
             border-width: 10px 10px 10px 10px;
-            border-style: solid;
-            border-color: #FA824C;
+            border-style: double;
+            border-color: #FFFF00;
 
             justify-content: space-around;
             box-sizing: border-box;
@@ -349,20 +346,39 @@
             align-items: stretch;
             align-content: flex-end;
 
-            outline-color: #0037FF;
             outline-style: double;
+            outline-width: 0.5rem;
             z-index: 11;
+            box-sizing: border-box;
         }
         .pokemon_title {
             height: 2rem;
             width: 14.5rem;
             font-size: 1.5rem;
-            color: #00FF2F;
             background-color: #191947;
             padding-left: 0.5rem;
             border-width: 0 0 0 1rem;
             border-color: #FF0000;
             border-style: double;
+            color: #00FF2F;
+        }
+        .pokemon_image:nth-child(6n+1) {
+            outline-color: #FF0000;
+        }
+        .pokemon_image:nth-child(6n+2) {
+            outline-color: #FF8000;
+        }
+        .pokemon_image:nth-child(6n+3) {
+            outline-color: #FFFF00;
+        }
+        .pokemon_image:nth-child(6n+4) {
+            outline-color: #00FF2F;
+        }
+        .pokemon_image:nth-child(6n+5) {
+            outline-color: #00FFF7;
+        }
+        .pokemon_image:nth-child(6n+6) {
+            outline-color: #FF00FF;
         }
         .pokemon_image:hover {
             width: 17rem;
@@ -497,28 +513,8 @@
         }
         
 /*=============== Battle Styling ===============*/
-        #battle_title_container {
-            width: 100vw;
-            height: 20vh;
-            display: flex;
-            
-            background-image: linear-gradient(90deg, #FF0000 0%, #FF8000 12.5%, #FFFF00 25%, #00FF2F 37.5%, #00FFF7 50%, #0037FF 62.5%, #3300FF 75%, #FF00FF 87.5%);
-            background-repeat: no-repeat;
-            background-size: cover;
-
-            justify-content: center;
-            align-items: center;
-            box-sizing: border-box;
-        }
         #battle_title {
-            width: 99.5%;
-            height: 95%;
-            text-align: center;
-            font-size: 5rem;
-            color: #FF8000;
-            background-color: #060628;
-            padding: 1rem;
-            box-sizing: border-box;
+            color: #00FF2F;
         }
         #battle_container {
             width: 100vw;
@@ -640,12 +636,12 @@
         #items_description {
             width: 100%;
             height: 50%;
-            color: #FA824C;
+            color: #FF8000;
             text-align: center;
             font-size: 3rem;
             padding: 1rem;
             margin: 0;
-            border-color: #FA824C;
+            border-color: #FF8000;
             border-style: double;
             border-width: 1rem;
             box-sizing: border-box;
@@ -935,30 +931,10 @@
         }
 
 /*=============== Forms Styling ===============*/
-        #forms_title_container {
-            width: 100vw;
-            display: flex;
-            flex-direction: row;
-            flex-wrap: nowrap;
-            background-image: url(sbrv1.jpg);
-            background-repeat: no-repeat;
-            background-size: cover;
-            z-index: 9;
-
-            /* text */
-            justify-content: center;
-            align-items: end;
-            box-sizing: border-box;
-            padding-bottom: 10px;
-            font-size: 1.5rem;
-        }
+        /* #forms_title_container {
+        } */
         #forms_title {
-            text-align: center;
-            font-size: 5rem;
-            background-color: #F5473D;
-            margin: 2rem;
-            padding: 1rem;
-            z-index: 9;
+            color: #00FFF7;
         }
         @keyframes forms_title_animation {
             24.99% {
@@ -1005,14 +981,26 @@
             animation-timing-function: linear;
             animation-fill-mode: forwards;
         }
-        #wooper {
-            width: 50vw;
-        }
-        #wooper_p {
-            width: 50vw;
-        }
-        #forms_container_1 {
+        .forms_container_1 {
+            width: 100vw;
             display: flex;
+        }
+        .forms_regional_variants {
+            width: 50vw;
+        }
+
+        #forms_description_1 {
+            width: 100vw;
+            height: 50vh;
+            color: #FF0000;
+            text-align: center;
+            font-size: 3rem;
+            padding: 1rem;
+            margin: 0;
+            border-color: #FF0000;
+            border-style: double;
+            border-width: 1rem;
+            box-sizing: border-box;
         }
         #ogerpon_container_1 {
             width: 100vw;
@@ -1031,14 +1019,55 @@
             background-position: center;
         }
         #forms_description_2 {
-            width: 40vw;
+            width: 40%;
+            height: 100%;
+            color: #FF8000;
+            text-align: center;
+            font-size: 3rem;
+            padding: 1rem;
+            margin: 0;
+            border-color: #FF8000;
+            border-style: double;
+            border-width: 1rem;
+            box-sizing: border-box;
+            position: relative;
+        }
+        #rusted_sword {
+            position: absolute;
+            left: 0%;
+            top: 60%;
+        }
+        #rusted_shield {
+            position: absolute;
+            left: 72%;
+            top: 60%;
+        }
+        #teal_mask {
+            position: absolute;
+            left: 5%;
+            top: 79%;
+        }
+        #hearthflame_mask {
+            position: absolute;
+            left: 26%;
+            top: 79%;
+        }
+        #cornerstone_mask {
+            position: absolute;
+            left: 47%;
+            top: 79%;
+        }
+        #wellspring_mask {
+            position: absolute;
+            left: 68%;
+            top: 79%;
         }
         #ogerpon {
             transform: scale(0.25);
             transform-origin: top left;
             position: absolute;
             left: 30%;
-            top: 30%;
+            top: 79%;
             /* border-style: dashed; */
         }
         #ogerpon_t {
@@ -1108,17 +1137,10 @@
             left: 50%;
             top: 45%;
         }
-        #rusted_sword {
-            position: absolute;
-            left: 38%;
-            top: 75%;
-        }
-        #rusted_shield {
-            position: absolute;
-            left: 46%;
-            top: 80%;
-        }
 /*=============== Customize Styling ===============*/
+        #customize_title {
+            color: #FF00FF;
+        }
         @keyframes customize_title_animation {
             24.99% {
                 background-image: url(pokedex_images/pokedex_squawkabilly.png);
@@ -1165,18 +1187,6 @@
             animation-fill-mode: forwards;
         }
         #customize_container_1 {
-            width: 100vw;
-            height: 200rem;
-            display: flex;
-            flex-direction: row;
-            flex-wrap: wrap;
-            /* background image */
-            /* background-color: #1C95CA; */
-            background: linear-gradient(45deg, #2ac7eb, #29a2d3);
-            z-index: 9;
-            border-width: 10px 10px 10px 10px;
-            border-style: solid;
-            border-color: #FA824C;
 
             /* text */
             justify-content: space-around;
