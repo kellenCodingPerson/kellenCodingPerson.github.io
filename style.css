@@ -126,16 +126,16 @@
                 background-image: url(pokedex_images/pokedex_porygon.png);
             }
             25% {
-                background-image: url(pokedex_images/pokedex_porygon2.png);
+                background-image: url(pokedex_images/pokedex_exeggutor.png);
             }
             49.99% {
-                background-image: url(pokedex_images/pokedex_porygon2.png);
+                background-image: url(pokedex_images/pokedex_exeggutor.png);
             }
             50% {
-                background-image: url(pokedex_images/pokedex_porygon_z.png);
+                background-image: url(pokedex_images/pokedex_sinistea.png);
             }
             74.99% {
-                background-image: url(pokedex_images/pokedex_porygon_z.png);
+                background-image: url(pokedex_images/pokedex_sinistea.png);
             }
             75% {
                 background-image: url(pokedex_images/pokedex_rotom2.png);
@@ -178,7 +178,7 @@
             padding: 1rem;
             z-index: 9;
             border-radius: 0 38% 0 38%;
-            border-width: 1rem;
+            border-width: 0.5rem;
             border-style: solid;
             border-color: transparent;
             background: 
@@ -193,6 +193,48 @@
             /* border-color: #00FF2F;
             border-style: dashed; */
         }
+        #homepage_container_1 {
+            width: 100vw;
+            height: 100vh;
+            color: #00FF2F;
+            text-align: center;
+            font-size: 3rem;
+            padding: 1rem;
+            margin: 0;
+            border-color: #00FF2F;
+            border-style: double;
+            border-width: 1rem 0 1rem 0;
+            box-sizing: border-box;
+            position: relative;
+        }
+        /* .homepage_image_1 {
+            width: 20vw;
+            height: 50vh;
+        }
+        #floette_eternal {
+            background-image: url(pokemon_pngs/floette_eternal.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+        } */
+        /* #zarude_dada {
+            height: 50vh;
+        }
+        #vivillon_pokeball {
+            height: 50vh;
+        }
+        #meltan_melmetal {
+            height: 50vh;
+        }
+        #ursaluna_bloodmoon {
+            height: 50vh;
+        }
+        #greninja_ash {
+            height: 50vh;
+        }
+        #pikachu_partner_cap {
+            height: 50vh;
+        } */
+
         #homepage_container_2 {
             width: 100vw;
             height: 100vh;
@@ -1033,70 +1075,72 @@
             position: relative;
         }
         #rusted_sword {
+            width: 30%;
             position: absolute;
             left: 0%;
             top: 60%;
         }
         #rusted_shield {
+            width: 30%;
             position: absolute;
             left: 72%;
             top: 60%;
         }
         #teal_mask {
+            width: 25%;
             position: absolute;
             left: 5%;
             top: 79%;
         }
         #hearthflame_mask {
+            width: 25%;
             position: absolute;
             left: 26%;
             top: 79%;
         }
         #cornerstone_mask {
+            width: 25%;
             position: absolute;
             left: 47%;
             top: 79%;
         }
         #wellspring_mask {
+            width: 25%;
             position: absolute;
             left: 68%;
             top: 79%;
         }
         #ogerpon {
-            transform: scale(0.25);
-            transform-origin: top left;
+            width: 30%;
             position: absolute;
-            left: 30%;
-            top: 79%;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
             /* border-style: dashed; */
         }
         #ogerpon_t {
-            transform: scale(0.5);
-            transform-origin: top left;
+            width: 30%;
             position: absolute;
             left: 5%;
             top: 60%;
             /* border-style: dashed; */
         }
         #ogerpon_w {
-            transform: scale(0.6);
-            transform-origin: top left;
+            width: 30%;
             position: absolute;
             left: 5%;
             top: 5%;
             /* border-style: dashed; */
         }
         #ogerpon_c {
-            transform: scale(0.6);
-            transform-origin: top left;
+            width: 30%;
             position: absolute;
             left: 63%;
             top: 5%;
             /* border-style: dashed; */
         }
         #ogerpon_h {
-            transform: scale(0.6);
-            transform-origin: top left;
+            width: 30%;
             position: absolute;
             left: 60%;
             top: 60%;
@@ -1171,67 +1215,65 @@
             position: relative;
         }
         #gengar_mega {
+            width: 20%;
             position: absolute;
-            transform: scale(0.6);
-            transform-origin: top left;
             left: 50%;
-            top: 60%;
+            top: 55%;
             z-index: 3;
         }
         #steelix_mega {
+            width: 50%;
             position: absolute;
-            transform: scaleX(-1) scale(1.5);
-            transform-origin: top left;
-            left: 40%;
-            top: 0%;
+            transform: scaleX(-1);
+            left: -10%;
+            top: -20%;
             z-index: 1;
         }
         #greninja_mega {
+            width: 30%;
             position: absolute;
-            transform: scaleX(-1) scale(0.7);
-            transform-origin: top left;
-            left: 80%;
-            top: 5%;
+            transform: scaleX(-1);
+            left: 50%;
+            top: -5%;
             z-index: 2;
         }
         #lucario_mega_z {
+            width: 25%;
             position: absolute;
-            transform: scaleX(-1) scale(0.7);
-            transform-origin: top left;
-            left: 25%;
-            top: 50%;
+            transform: scaleX(-1);
+            left: 0%;
+            top: 45%;
             z-index: 2;
         }
         #gardevoir_mega {
+            width: 25%;
             position: absolute;
-            transform: scale(0.6);
-            transform-origin: top left;
             left: 70%;
-            top: 57%;
+            top: 45%;
             z-index: 2;
         }
         #beedrill_mega {
+            width: 20%;
             position: absolute;
-            transform: scaleX(-1) scale(0.6);
-            transform-origin: top left;
-            left: 60%;
-            top: 20%;
+            transform: scaleX(-1);
+            left: 42%;
+            top: 15%;
             z-index: 2;
         }
         #falinks_mega {
+            width: 35%;
             position: absolute;
-            transform: scaleX(-1) scale(0.9);
-            transform-origin: top left;
-            left: 50%;
-            top: 55%;
+            transform: scaleX(-1);
+            left: 20%;
+            top: 45%;
             z-index: 2;
         }
         #golurk_mega {
+            width: 50%;
             position: absolute;
-            transform: scaleX(-1) scale(1.2);
-            transform-origin: top left;
-            left: 110%;
-            top: 15%;
+            transform: scaleX(-1);
+            left: 70%;
+            top: -10%;
             z-index: 1;
         }
 /*=============== Customize Styling ===============*/
