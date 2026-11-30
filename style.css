@@ -1172,51 +1172,67 @@
         }
         #gengar_mega {
             position: absolute;
-            transform: scaleX(-1) scale(0.7);
-            left: 0%;
-            top: 0%;
+            transform: scale(0.6);
+            transform-origin: top left;
+            left: 50%;
+            top: 60%;
+            z-index: 3;
         }
         #steelix_mega {
             position: absolute;
-            transform: scaleX(-1) scale(0.7);
-            left: 18%;
-            top: 40%;
+            transform: scaleX(-1) scale(1.5);
+            transform-origin: top left;
+            left: 40%;
+            top: 0%;
+            z-index: 1;
         }
         #greninja_mega {
             position: absolute;
-            transform: scale(0.8);
-            left: 45%;
-            top: 0%;
+            transform: scaleX(-1) scale(0.7);
+            transform-origin: top left;
+            left: 80%;
+            top: 5%;
+            z-index: 2;
         }
         #lucario_mega_z {
             position: absolute;
-            transform: scale(0.7);
-            left: 67%;
-            top: 40%;
+            transform: scaleX(-1) scale(0.7);
+            transform-origin: top left;
+            left: 25%;
+            top: 50%;
+            z-index: 2;
         }
         #gardevoir_mega {
             position: absolute;
             transform: scale(0.6);
-            left: 0%;
-            top: 40%;
+            transform-origin: top left;
+            left: 70%;
+            top: 57%;
+            z-index: 2;
         }
         #beedrill_mega {
             position: absolute;
-            transform: scale(0.8);
-            left: 22%;
-            top: 0%;
+            transform: scaleX(-1) scale(0.6);
+            transform-origin: top left;
+            left: 60%;
+            top: 20%;
+            z-index: 2;
         }
         #falinks_mega {
             position: absolute;
-            transform: scale(0.8);
-            left: 44%;
-            top: 40%;
+            transform: scaleX(-1) scale(0.9);
+            transform-origin: top left;
+            left: 50%;
+            top: 55%;
+            z-index: 2;
         }
         #golurk_mega {
             position: absolute;
-            transform: scaleX(-1) scale(0.7);
-            left: 67%;
-            top: 0%;
+            transform: scaleX(-1) scale(1.2);
+            transform-origin: top left;
+            left: 110%;
+            top: 15%;
+            z-index: 1;
         }
 /*=============== Customize Styling ===============*/
         #customize_title {
