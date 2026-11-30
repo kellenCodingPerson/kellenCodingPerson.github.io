@@ -193,7 +193,7 @@
             /* border-color: #00FF2F;
             border-style: dashed; */
         }
-        #homepage_container_1 {
+        #homepage_container_2 {
             width: 100vw;
             height: 100vh;
             display: flex;
@@ -202,10 +202,10 @@
             justify-content: center;
             align-items: end;
         }
-        #homepage_description_1 {
+        #homepage_description_2 {
             width: 50vw;
         }
-        .homepage_image_1 {
+        .homepage_image_2 {
             width: 25%;
             aspect-ratio: 265/193;
             background-size: cover;
@@ -1136,6 +1136,87 @@
             position: absolute;
             left: 50%;
             top: 45%;
+        }
+
+        #mega_container {
+            width: 100vw;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        #mega_description {
+            width: 50%;
+            aspect-ratio: 1;
+            color: #FF00FF;
+            text-align: center;
+            font-size: 3rem;
+            padding: 1rem;
+            margin: 0;
+            border-color: #FF00FF;
+            border-style: double;
+            border-width: 1rem;
+            box-sizing: border-box;
+            position: relative;
+        }
+        #mega_image {
+            width: 50%;
+            margin: 0;
+        }
+        #lumiose {
+            width: 100vw;
+            height: 100vh;
+            background-image: url(lumiose_city.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        #gengar_mega {
+            position: absolute;
+            transform: scaleX(-1) scale(0.7);
+            left: 0%;
+            top: 0%;
+        }
+        #steelix_mega {
+            position: absolute;
+            transform: scaleX(-1) scale(0.7);
+            left: 18%;
+            top: 40%;
+        }
+        #greninja_mega {
+            position: absolute;
+            transform: scale(0.8);
+            left: 45%;
+            top: 0%;
+        }
+        #lucario_mega_z {
+            position: absolute;
+            transform: scale(0.7);
+            left: 67%;
+            top: 40%;
+        }
+        #gardevoir_mega {
+            position: absolute;
+            transform: scale(0.6);
+            left: 0%;
+            top: 40%;
+        }
+        #beedrill_mega {
+            position: absolute;
+            transform: scale(0.8);
+            left: 22%;
+            top: 0%;
+        }
+        #falinks_mega {
+            position: absolute;
+            transform: scale(0.8);
+            left: 44%;
+            top: 40%;
+        }
+        #golurk_mega {
+            position: absolute;
+            transform: scaleX(-1) scale(0.7);
+            left: 67%;
+            top: 0%;
         }
 /*=============== Customize Styling ===============*/
         #customize_title {
@@ -3416,7 +3497,7 @@
             background-image: url(pokemon_pngs/crabominable.png);
         }
         #Oricorio {
-            background-image: url(pokemon_pngs/oricorio.png);
+            background-image: url(pokemon_pngs/oricorio_balie.png);
         }
         #Cutiefly {
             background-image: url(pokemon_pngs/cutiefly.png);
