@@ -122,26 +122,62 @@
         }
 /*=============== Homepage Styling ===============*/
         @keyframes homepage_title_animation {
-            24.99% {
+            9.99% {
                 background-image: url(pokedex_images/pokedex_porygon.png);
             }
-            25% {
-                background-image: url(pokedex_images/pokedex_exeggutor.png);
+            10% {
+                background-image: url(pokedex_images/pokedex_bronzong.png);
+            }
+            19.99% {
+                background-image: url(pokedex_images/pokedex_bronzong.png);
+            }
+            20% {
+                background-image: url(pokedex_images/pokedex_kingambit.png);
+            }
+            29.99% {
+                background-image: url(pokedex_images/pokedex_kingambit.png);
+            }
+            30% {
+                background-image: url(pokedex_images/pokedex_annihilape.png);
+            }
+            39.99% {
+                background-image: url(pokedex_images/pokedex_annihilape.png);
+            }
+            40% {
+                background-image: url(pokedex_images/pokedex_morgrem.png);
             }
             49.99% {
-                background-image: url(pokedex_images/pokedex_exeggutor.png);
+                background-image: url(pokedex_images/pokedex_morgrem.png);
             }
             50% {
-                background-image: url(pokedex_images/pokedex_sinistea.png);
+                background-image: url(pokedex_images/pokedex_milotic.png);
             }
-            74.99% {
-                background-image: url(pokedex_images/pokedex_sinistea.png);
+            59.99% {
+                background-image: url(pokedex_images/pokedex_milotic.png);
             }
-            75% {
-                background-image: url(pokedex_images/pokedex_rotom2.png);
+            60% {
+                background-image: url(pokedex_images/pokedex_noivern.png);
+            }
+            69.99% {
+                background-image: url(pokedex_images/pokedex_noivern.png);
+            }
+            70% {
+                background-image: url(pokedex_images/pokedex_mismagius.png);
+            }
+            79.99% {
+                background-image: url(pokedex_images/pokedex_mismagius.png);
+            }
+            80% {
+                background-image: url(pokedex_images/pokedex_spiritomb.png);
+            }
+            89.99% {
+                background-image: url(pokedex_images/pokedex_spiritomb.png);
+            }
+            90% {
+                background-image: url(pokedex_images/pokedex_umbreon.png);
             }
             99.99% {
-                background-image: url(pokedex_images/pokedex_rotom2.png);
+                background-image: url(pokedex_images/pokedex_umbreon.png);
             }
             100% {
                 background-image: url(pokedex_images/pokedex_porygon.png);
@@ -163,7 +199,7 @@
 
             /* cycles through background images */
             animation-name: homepage_title_animation;
-            animation-duration: 10s;
+            animation-duration: 30s;
             animation-iteration-count: infinite;
             animation-timing-function: linear;
             animation-fill-mode: forwards;
@@ -192,6 +228,13 @@
             color: #00FF2F;
             /* border-color: #00FF2F;
             border-style: dashed; */
+        }
+        #homepage_main_container {
+            width: 100vw;
+            display: flex;
+            flex-wrap: wrap;
+            margin: 0;
+            padding: 0;
         }
         #homepage_container_1 {
             width: 100vw;
@@ -340,12 +383,11 @@
         }
         #species_container_1 {
             width: 100vw;
-            height: 100vh;
             color: #00FF2F;
             text-align: center;
-            font-size: 2rem;
+            font-size: 3rem;
             background-color: #191947;
-            padding: 1rem;
+            padding: 5rem;
             margin: 0;
             border-color: #00FF2F;
             border-style: double;
