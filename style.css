@@ -1272,7 +1272,7 @@
             width: 50%;
             position: absolute;
             transform: scaleX(-1);
-            left: 70%;
+            left: 65%;
             top: -10%;
             z-index: 1;
         }
