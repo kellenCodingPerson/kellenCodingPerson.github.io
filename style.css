@@ -242,9 +242,6 @@
         #homepage_container_1 {
             width: 100vw;
             height: 100vh;
-            color: #00FF2F;
-            text-align: center;
-            font-size: 3rem;
             padding: 1rem;
             margin: 0;
             border-color: #00FF2F;
@@ -311,7 +308,15 @@
             background-image: url(pokemon_pngs/magearna_original.png);
             animation-delay: 14s;
         }
-
+        #homepage_description_1 {
+            position: absolute;
+            color: #00FF2F;
+            text-align: center;
+            font-size: 3rem;
+            top: 70%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
         #homepage_container_2 {
             width: 100vw;
             height: 100vh;
@@ -323,6 +328,10 @@
         }
         #homepage_description_2 {
             width: 50vw;
+            color: #00FF2F;
+            text-align: center;
+            font-size: 3rem;
+
         }
         .homepage_image_2 {
             width: 25%;
@@ -807,8 +816,7 @@
             border-color: #00FF2F; */
         }
         .item_image {
-            width: 10rem;
-            height: 10rem;
+            width: 11%;
         }
         
         /* abilities styling */
@@ -835,7 +843,6 @@
             border-style: double;
             border-width: 1rem;
             box-sizing: border-box;
-
         }
         .ability_tag_outer {
             width: 33rem;
@@ -967,7 +974,7 @@
             height: 100%;
             color: #FF0000;
             text-align: center;
-            font-size: 2rem;
+            font-size: 1.7rem;
             padding: 1rem;
             margin: 0;
             box-sizing: border-box;
@@ -1048,9 +1055,9 @@
         #terapagos {
             width: 50%;
             position: absolute;
-            left: -20%;
-            top: 35%;
-            transform: rotate(5deg);
+            left: 45%;
+            top: -30%;
+            transform: scaleX(-1) rotate(5deg);
         }
         
         
@@ -1133,7 +1140,19 @@
         .forms_regional_variants {
             width: 50vw;
         }
-
+        #zoroark {
+            width: 20%;
+            position: absolute;
+            left: 15%;
+            top: -50%;
+            transform: scaleX(-1);
+        }
+        #zoroark_hisui {
+            width: 20%;
+            position: absolute;
+            left: 80%;
+            top: 65%;
+        }
         #forms_description_1 {
             width: 100vw;
             height: 50vh;
@@ -1146,6 +1165,7 @@
             border-style: double;
             border-width: 1rem;
             box-sizing: border-box;
+            position: relative;
         }
         #ogerpon_container_1 {
             width: 100vw;
@@ -1379,6 +1399,51 @@
             top: -10%;
             z-index: 1;
         }
+        #ursaluna_container {
+            width: 100vw;
+            aspect-ratio: 3025/981;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            flex-wrap: nowrap;
+            border-style: dashed;
+            box-sizing: border-box;
+            padding: 0;
+            position: relative;
+        }
+        #ursaluna_description {
+            width: 40%;
+            color: #00fff7;
+            text-align: center;
+            font-size: 3rem;
+            padding: 1rem;
+            margin: 0;
+            border-color: #00fff7;
+            border-style: double;
+            border-width: 1rem;
+            box-sizing: border-box;
+        }
+        #ursaluna_background {
+            width: 60%;
+            aspect-ratio: 2880/1126;
+            /* border-style: dashed; */
+            background-image: url(bloodmoon_sighting.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            padding: 1rem;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+            position: relative;
+        }
+        .alternate_form {
+            width: 20%;
+            position: absolute;
+        }
+
 /*=============== Customize Styling ===============*/
         #customize_title {
             color: #FF00FF;
