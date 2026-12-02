@@ -935,15 +935,30 @@
             height: 100%;
             color: #FF00FF;
             text-align: center;
-            font-size: 3rem;
+            font-size: 2rem;
             padding: 1rem;
             margin: 0;
             border-color: #FF00FF;
             border-style: double;
             border-width: 1rem;
             box-sizing: border-box;
+            position: relative;
+        }
+        #smeargle {
+            width: 30%;
+            position: absolute;
+            left: -110%;
+            top: -20%;
+        }
+        #mew {
+            width: 25%;
+            position: absolute;
+            left: -15%;
+            top: 65%;
+            transform: scaleX(-1) rotate(-20deg);
         }
 
+        /* dynamax */
         #dynamax_container {
             height: 80vh;
         }
@@ -952,7 +967,7 @@
             height: 100%;
             color: #FF0000;
             text-align: center;
-            font-size: 3rem;
+            font-size: 2rem;
             padding: 1rem;
             margin: 0;
             box-sizing: border-box;
@@ -984,7 +999,7 @@
             height: 100%;
             color: #FFFF00;
             text-align: center;
-            font-size: 3rem;
+            font-size: 2rem;
             padding: 1rem;
             margin: 0;
             border-color: #FFFF00;
@@ -1019,16 +1034,23 @@
             transform: translate(-50%, -50%);
         }
         #tera_koraidon {
-            width: 15rem;
+            width: 30%;
             position: absolute;
             left: 2%;
             top: 5%;
         }
         #tera_miraidon {
-            width: 15rem;
+            width: 30%;
             position: absolute;
             left: 70%;
             top: 50%;
+        }
+        #terapagos {
+            width: 50%;
+            position: absolute;
+            left: -20%;
+            top: 35%;
+            transform: rotate(5deg);
         }
         
         
