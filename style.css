@@ -120,6 +120,9 @@
             padding: 1rem;
             box-sizing: border-box;
         }
+        h3 {
+            margin: 0.5rem;
+        }
 /*=============== Homepage Styling ===============*/
         @keyframes homepage_title_animation {
             9.99% {
@@ -762,6 +765,11 @@
             box-sizing: border-box;
             position: relative;
         }
+        #items_description_inner {
+            width: 50%;
+            margin-left: 25%;
+            margin-right: 25%;
+        }
         #global_link_sneasler {
             position: absolute;
             width: 20%;
@@ -1399,12 +1407,43 @@
             animation-fill-mode: forwards;
         }
         #customize_container_1 {
-
             /* text */
             justify-content: space-around;
             box-sizing: border-box;
             padding-bottom: 10px;
             font-size: 1.5rem;
+        }
+
+        /* marks */
+        #paldea {
+            width: 60%;
+            margin: 0;
+        }
+        #marks_container {
+            width: 100vw;
+            aspect-ratio: 3025/981;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            flex-wrap: nowrap;
+            border-style: dashed;
+            box-sizing: border-box;
+            padding: 0;
+            position: relative;
+        }
+        #marks_description {
+            width: 40%;
+            height: 100%;
+            color: #FF0000;
+            text-align: center;
+            font-size: 3rem;
+            background-color: #191947;
+            padding: 1rem;
+            margin: 0;
+            border-color: #FF0000;
+            border-style: double;
+            border-width: 1rem;
+            box-sizing: border-box;
         }
         #pokedex_background {
             width: 60%;
@@ -1422,6 +1461,36 @@
             align-items: center;
             position: relative;
         }
+        .mark {
+            width: 15%;
+            position: absolute;
+        }
+        #itemfinder_mark {
+            left: 45%;
+            top: 0%;
+        }
+        #alpha_mark {
+            left: 62.5%;
+            top: 0%;
+        }
+        #titan_mark {
+            left: 80%;
+            top: 0%;
+        }
+        #rare_mark {
+            left: 45%;
+            top: 50%;
+        }
+        #uncommon_mark {
+            left: 62.5%;
+            top: 50%;
+        }
+        #fishing_mark {
+            left: 80%;
+            top: 50%;
+        }
+
+        /* shinies */
         .shiny_image {
             position: absolute;
         }
@@ -1501,13 +1570,130 @@
             width: 30%;
             left: 35%;
             top: 50%;
-            z-index: 1;
+            z-index: 2;
         }
         #shiny_drednaw {
             width: 30%;
             left: 75%;
             top: 40%;
             z-index: 2;
+        }
+
+        /* cosmetic forms */
+        #hisui {
+            width: 50%;
+            aspect-ratio: 1280/720;
+            margin: 0;
+            background-image: url(hisui.webp);
+            background-size: cover;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+        #cosmetic_forms_description {
+            width: 50%;
+            height: 100%;
+            color: #FF00FF;
+            text-align: center;
+            font-size: 3rem;
+            padding: 1rem;
+            margin: 0;
+            border-color: #FF00FF;
+            border-style: double;
+            border-width: 1rem;
+            box-sizing: border-box;
+        }
+        .minior {
+            width: 20%;
+            position: absolute;
+        }
+        #minior_blue {
+            left: 65%;
+            top: 5%;
+        }
+        #minior_green {
+            left: 50%;
+            top: 30%;
+        }
+        #minior_indigo {
+            left: 35%;
+            top: 60%;
+        }
+        #minior_orange {
+            left: 20%;
+            top: 30%;
+        }
+        #minior_purple {
+            left: 65%;
+            top: 60%;
+        }
+        #minior_red {
+            left: 5%;
+            top: 5%;
+        }
+        #minior_yellow {
+            left: 35%;
+            top: 5%;
+        }
+        #gastrodon_east {
+            width: 40%;
+            position: absolute;
+            transform: scaleX(-1);
+            left: 75%;
+            top: 5%;
+            z-index: 1;
+        }
+        #gastrodon_west {
+            width: 40%;
+            position: absolute;
+            left: -10%;
+            top: 35%;
+            z-index: 1;
+        }
+        #wild_area {
+            width: 60%;
+            background-image: url(wild_area.avif);
+            background-repeat: no-repeat;
+            background-size: cover;
+            position: relative;
+        }
+        #dudunsparce_2 {
+            width: 40%;
+            position: absolute;
+            left: -5%;
+            top: -10%;
+        }
+        #dudunsparce_3 {
+            width: 50%;
+            position: absolute;
+            transform: scaleX(-1);
+            left: -10%;
+            top: 30%;
+        }
+        #unfezant_male {
+            width: 40%;
+            position: absolute;
+            transform: scaleX(-1);
+            left: 30%;
+            top: -20%;
+        }
+        #unfezant_female {
+            width: 35%;
+            position: absolute;
+            transform: scaleX(-1);
+            left: 55%;
+            top: -15%;
+        }
+        #gl_magearna {
+            width: 35%;
+            position: absolute;
+            left: 40%;
+            top: 40%;
+        }
+        #gl_magearna_original {
+            width: 35%;
+            position: absolute;
+            left: 70%;
+            top: 30%;
         }
 /*=============== Pokemon Image Styling ===============*/
         #Bulbasaur {

@@ -48,7 +48,7 @@
     <!-- title -->
     <div id="customize_title_container" class="title_container">
         <div id="customize_title" class="title">
-            This is the customize page
+            Customization
         </div>
     </div>
 
@@ -57,13 +57,22 @@
 
     <div id="battle_container">
 
-        <!-- stats -->
-         <div id="stats_container">
-            <div id="stats_description">Explain marks</div>
-            <img src="floette_stats.jpg" id="floette_stats">
+        <!-- marks -->
+         <div id="marks_container">
+            <div id="marks_description">
+                <h3>Marks</h3>
+                Special badges that display a unique title when a pokemon is sent into battle
+                <img src="itemfinder_mark.png" id="itemfinder_mark" class="mark">
+                <img src="alpha_mark.png" id="alpha_mark" class="mark">
+                <img src="titan_mark.png" id="titan_mark" class="mark">
+                <img src="rare_mark.png" id="rare_mark" class="mark">
+                <img src="uncommon_mark.png" id="uncommon_mark" class="mark">
+                <img src="fishing_mark.png" id="fishing_mark" class="mark">
+            </div>
+            <img src="paldea.webp" id="paldea">
          </div>
 
-        <!-- items -->
+        <!-- pokeball -->
          <div id="items_container" class="battle_section">
             <div id="items_image_container">
                 <img class="item_image" src="pokeball_pngs/poke_ball.png">
@@ -85,14 +94,19 @@
                 <img class="item_image" src="pokeball_pngs/luxury_ball.png">
                 <img class="item_image" src="pokeball_pngs/beast_ball.png">
             </div>
-            <div id="items_description">Explain pokeballs
+            <div id="items_description">
+                <h3>Pokeballs</h3>
+                Choose the pokeball that your pokemon will come in (each one plays different particle effects when sent into battle)
             </div>
         </div>
 
         <!-- shinies -->
         <!-- reuse code from battle page -->
         <div id="abilities_container" class="battle_section">
-            <div id="abilities_description">Explain shinies here</div>
+            <div id="abilities_description">
+                <h3>Shiny Pokemon</h3>
+                Choose between the standard color or the rare shiny variant of your species
+            </div>
 
             <div id="pokedex_background">
                 <img src="home_images/shiny_pokemon/shiny_lunala.png" class="shiny_image" id="shiny_lunala">
@@ -112,21 +126,38 @@
             </div>
         </div>
 
-        <!-- moves -->
-        <div id="moves_container" class="battle_section">
-            <div id="moves_image_container">
-                <img src="behemoth_blade.png" class="moves_image">
-                <img src="pyro_ball.png" class="moves_image">
-                <img src="protect.png" class="moves_image">
-                <img src="trick_room.png" class="moves_image">
+        <!-- cosmetic forms -->
+        <div id="cosmetic_forms_container" class="battle_section">
+            <div id="hisui">
+                <img src="global_link/global_link_minior_red.png" id="minior_red" class="minior">
+                <img src="global_link/global_link_minior_orange.png" id="minior_orange" class="minior">
+                <img src="global_link/global_link_minior_yellow.png" id="minior_yellow" class="minior">
+                <img src="global_link/global_link_minior_green.png" id="minior_green" class="minior">
+                <img src="global_link/global_link_minior_blue.png" id="minior_blue" class="minior">
+                <img src="global_link/global_link_minior_indigo.png" id="minior_indigo" class="minior">
+                <img src="global_link/global_link_minior_purple.png" id="minior_purple" class="minior">
+                <img src="global_link/global_link_gastrodon_east.png" id="gastrodon_east">
+                <img src="global_link/global_link_gastrodon_west.png" id="gastrodon_west">
             </div>
-            <div id="moves_description">Explain what cosmetic forms are i guess</div>
+            <div id="moves_description">
+                <h3>Cosmetic Forms</h3>
+                Some species have purely cosmetic form differences
+            </div>
         </div>
 
-        <!-- tera type -->
+        <!-- name -->
         <div id="tera_container" class="battle_section">
-            <div id="tera_description">name</div>
-            <div id="tera_image">
+            <div id="tera_description">
+                <h3>Name</h3>
+                Give your pokemon a unique nickname
+            </div>
+            <div id="wild_area">
+                <img src="global_link/global_link_dudunsparce_2.png" id="dudunsparce_2">
+                <img src="global_link/global_link_dudunsparce_3.png" id="dudunsparce_3">
+                <img src="global_link/global_link_unfezant_female.png" id="unfezant_female">
+                <img src="global_link/global_link_unfezant_male.png" id="unfezant_male">
+                <img src="global_link/global_link_magearna.png" id="gl_magearna">
+                <img src="global_link/global_link_magearna_original.png" id="gl_magearna_original">
             </div>
         </div>
 </body>
