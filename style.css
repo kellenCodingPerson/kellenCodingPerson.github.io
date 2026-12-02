@@ -250,33 +250,64 @@
             box-sizing: border-box;
             position: relative;
         }
-        /* .homepage_image_1 {
+        .homepage_image_1 {
             width: 20vw;
-            height: 50vh;
+            aspect-ratio: 1;
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+            position: absolute;
+            top: 5%;
+            left: -20%;
+            animation-name: homepage_rare;
+            animation-duration: 16s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+        /* images will slide across screen */
+        @keyframes homepage_rare {
+            0% {
+                left: -20%;
+            }
+            62.5% {
+                left: 100%;
+            }
+            100% {
+                left: 100%;
+            }      
         }
         #floette_eternal {
             background-image: url(pokemon_pngs/floette_eternal.png);
-            background-size: cover;
-            background-repeat: no-repeat;
-        } */
-        /* #zarude_dada {
-            height: 50vh;
+            animation-delay: 0s;
+        }
+        #zarude_dada {
+            background-image: url(pokemon_pngs/zarude_dada.png);
+            animation-delay: 2s;
         }
         #vivillon_pokeball {
-            height: 50vh;
+            background-image: url(pokemon_pngs/vivillon_pokeball.png);
+            animation-delay: 4s;
         }
         #meltan_melmetal {
-            height: 50vh;
+            background-image: url(meltan_melmetal.png);
+            animation-delay: 6s;
         }
         #ursaluna_bloodmoon {
-            height: 50vh;
+            background-image: url(pokemon_pngs/ursaluna_bloodmoon.png);
+            animation-delay: 8s;
         }
         #greninja_ash {
-            height: 50vh;
+            background-image: url(pokemon_pngs/greninja_ash.png);
+            animation-delay: 10s;
         }
         #pikachu_partner_cap {
-            height: 50vh;
-        } */
+            background-image: url(pokemon_pngs/pikachu_partner_cap.png);
+            animation-delay: 12s;
+        }
+        #magearna_original {
+            background-image: url(pokemon_pngs/magearna_original.png);
+            animation-delay: 14s;
+        }
 
         #homepage_container_2 {
             width: 100vw;
@@ -1374,6 +1405,109 @@
             box-sizing: border-box;
             padding-bottom: 10px;
             font-size: 1.5rem;
+        }
+        #pokedex_background {
+            width: 60%;
+            aspect-ratio: 2880/1126;
+            /* border-style: dashed; */
+            background-image: url(pokedex_background.jpeg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            padding: 1rem;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+            position: relative;
+        }
+        .shiny_image {
+            position: absolute;
+        }
+        #shiny_lunala {
+            width: 40%;
+            left: 72%;
+            top: -40%;
+            z-index: 1;
+        }
+        #shiny_minior {
+            width: 20%;
+            left: 52%;
+            top: 27%;
+            z-index: 2;
+        }
+        #shiny_tapu_koko {
+            width: 30%;
+            left: -5%;
+            top: 50%;
+            z-index: 1;
+        }
+        #shiny_gigalith {
+            width: 30%;
+            left: 30%;
+            top: -20%;
+            z-index: 1;
+        }
+        #shiny_applin {
+            width: 15%;
+            left: 35%;
+            top: 32%;
+            z-index: 1;
+        }
+        #shiny_blacephalon {
+            width: 30%;
+            left: -10%;
+            top: -5%;
+            z-index: 1;
+        }
+        #shiny_charjabug {
+            width: 15%;
+            left: 15%;
+            top: 30%;
+            z-index: 1;
+        }
+        #shiny_clawitzer {
+            width: 30%;
+            left: 75%;
+            top: 18%;
+            z-index: 1;
+        }
+        #shiny_drifloon {
+            width: 30%;
+            left: 50%;
+            top: -20%;
+            z-index: 1;
+        }
+        #shiny_greninja {
+            width: 30%;
+            left: 55%;
+            top: 35%;
+            z-index: 2;
+        }
+        #shiny_oricorio_baile {
+            width: 30%;
+            left: 15%;
+            top: 40%;
+            z-index: 1;
+        }
+        #shiny_toucannon {
+            width: 20%;
+            left: 13%;
+            top: -5%;
+            z-index: 1;
+        }
+        #shiny_zoroark_hisui {
+            width: 30%;
+            left: 35%;
+            top: 50%;
+            z-index: 1;
+        }
+        #shiny_drednaw {
+            width: 30%;
+            left: 75%;
+            top: 40%;
+            z-index: 2;
         }
 /*=============== Pokemon Image Styling ===============*/
         #Bulbasaur {

@@ -5,39 +5,55 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>testing</title>
     <style>
-        .outer-flex {
-            display: flex;
-            flex-direction: column;
-            background-color: blue;
-        }
+        .slider-window {
+  width: 100%; /* Or fixed width like 600px */
+  overflow: hidden;
+}
 
-        .inner-flex {
-            display: flex;
-            position: relative;
-            background-color: red;
-        }
+.slider-track {
+  display: flex;
+  /* 8 steps * 3s each = 24s total loop */
+  animation: slide8WithPauses 24s ease-in-out infinite;
+}
 
-        .dropdown {
-            position: absolute;
-            top: 100%;
-            left: 0;
-            z-index: 10; /* Works because flex-item-1 has z-index: auto */
-        }
+.slider-track img {
+  width: 100%; /* Each image takes full width of the window */
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+@keyframes slide8WithPauses {
+  /* Image 1: Pause (0% - 10%), then slide to Image 2 (10% - 12.5%) */
+  0%, 10%     { transform: translateX(0%); }
+  12.5%, 22.5% { transform: translateX(-100%); } /* Image 2 */
+  25%, 35%    { transform: translateX(-200%); } /* Image 3 */
+  37.5%, 47.5% { transform: translateX(-300%); } /* Image 4 */
+  50%, 60%    { transform: translateX(-400%); } /* Image 5 */
+  62.5%, 72.5% { transform: translateX(-500%); } /* Image 6 */
+  75%, 85%    { transform: translateX(-600%); } /* Image 7 */
+  87.5%, 97.5% { transform: translateX(-700%); } /* Image 8 */
+  
+  /* Slide to Image 1 duplicate at 100%, which instantly resets to 0% */
+  100%        { transform: translateX(-800%); }
+}
+
     </style>
 </head>
 <body>
-    <div class="outer-flex">
-        <div class="flex-item-1">
-            <!-- No z-index on flex-item-1 so it doesn't trap the dropdown -->
-            <div class="inner-flex">
-            <button>Menu</button>
-            <div class="dropdown">I can overlap flex-item-2!</div>
-            </div>
-        </div>
-        
-        <div class="flex-item-2">
-            Content below
-        </div>
+    <div class="slider-window">
+  <div class="slider-track">
+    <img src="pokemon_pngs/pikachu_original_cap.png" alt="1">
+    <img src="pokemon_pngs/pikachu_hoenn_cap.png" alt="2">
+    <img src="pokemon_pngs/pikachu_sinnoh_cap.png" alt="3">
+    <img src="pokemon_pngs/pikachu_unova_cap.png" alt="4">
+    <img src="pokemon_pngs/pikachu_kalos_cap.png" alt="5">
+    <img src="pokemon_pngs/pikachu_unova_cap.png" alt="6">
+    <img src="pokemon_pngs/pikachu_world_cap.png" alt="7">
+    <img src="img8.pokemon_pngs/pikachu_partner_cap.png" alt="8">
+    <!-- Duplicate of the 1st image for a seamless loop -->
+    <img src="img1.pokemon_pngs/pikachu_original_cap.png" alt="1 duplicate">
+  </div>
 </div>
+
 </body>
 </html>
