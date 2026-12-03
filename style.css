@@ -331,7 +331,7 @@
             color: #00FF2F;
             text-align: center;
             font-size: 3rem;
-
+            justify-content: center;
         }
         .homepage_image_2 {
             width: 25%;
@@ -1440,8 +1440,111 @@
             position: relative;
         }
         .alternate_form {
-            width: 20%;
             position: absolute;
+        }
+        #rotom {
+            width: 20%;
+            left: 40%;
+            top: 55%;
+            z-index: 3;
+        }
+        #rotom_wash {
+            width: 25%;
+            left: 15%;
+            top: 50%;
+            z-index: 4;
+        }
+        #rotom_heat {
+            width: 17%;
+            left: 68%;
+            top: 10%;
+            z-index: 3;
+        }
+        #rotom_frost {
+            width: 20%;
+            left: 38%;
+            top: 25%;
+            z-index: 2;
+        }
+        #rotom_mow {
+            width: 17%;
+            left: 55%;
+            top: 10%;
+            z-index: 4;
+        }
+        #rotom_fan {
+            width: 20%;
+            left: 15%;
+            top: -20%;
+            z-index: 1;
+        }
+        #indeedee_male {
+            width: 25%;
+            left: -5%;
+            top: -5%;
+            z-index: 1;
+        }
+        #indeedee_female {
+            width: 25%;
+            left: 15%;
+            top: 15%;
+            z-index: 1;
+        }
+        #toxtricity_lowkey {
+            width: 30%;
+            left: 20%;
+            top: 35%;
+            z-index: 2;
+        }
+        #toxtricity_amped {
+            width: 30%;
+            left: 50%;
+            top: 35%;
+            z-index: 2;
+        }
+        #oricorio_baile {
+            width: 20%;
+            left: 60%;
+            top: -10%;
+            z-index: 2;
+        }
+        #oricorio_pompom {
+            width: 20%;
+            left: 90%;
+            top: -10%;
+            z-index: 1;
+        }
+        #oricorio_pau {
+            width: 17%;
+            left: 75%;
+            top: -10%;
+            z-index: 1;
+        }
+        #oricorio_sensu {
+            width: 20%;
+            left: 85%;
+            top: 20%;
+            z-index: 3;
+        }
+        #kyurem {
+            width: 30%;
+            left: 35%;
+            top: -20%;
+            z-index: 1;
+        }
+        #kyurem_black {
+            width: 40%;
+            left: 70%;
+            top: 20%;
+            z-index: 1;
+            transform: scaleX(-1);
+        }
+        #kyurem_white {
+            width: 40%;
+            left: -15%;
+            top: 20%;
+            z-index: 1;
+            transform: scaleX(-1);
         }
 
 /*=============== Customize Styling ===============*/
