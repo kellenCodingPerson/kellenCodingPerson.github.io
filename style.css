@@ -1168,14 +1168,19 @@
             left: 70%;
             top: 50%;
         }
-        #terapagos {
+        #terapagos_terestal {
             width: 50%;
             position: absolute;
             left: 45%;
             top: -30%;
             transform: scaleX(-1) rotate(5deg);
         }
-        
+        #terapagos {
+            width: 30%;
+            position: absolute;
+            left: 0%;
+            top: 50%;
+        }
         
         /* flying pokemon animations */
         @keyframes rayquaza_flight {
